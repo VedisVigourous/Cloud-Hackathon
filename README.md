@@ -95,7 +95,7 @@ If all **800 students** open CloudWise simultaneously during evaluation or a liv
 ### Local Setup
 
 ```bash
-git clone https://github.com/shlokabesec/Cloud-Hackathon.git
+git clone https://github.com/VedisVigourous/Cloud-Hackathon.git
 cd Cloud-Hackathon
 npm install
 cp .env.example .env.local
@@ -161,7 +161,7 @@ curl -X POST http://localhost:3000/api/estimate \
 
 - **Live Demo (Frontend):** `[PASTE VERCEL URL AFTER DEPLOY — see DEPLOY.md]`
 - **Health Endpoint:** `[PASTE https://<your-app>.vercel.app/health]`
-- **GitHub Repository:** https://github.com/shlokabesec/Cloud-Hackathon
+- **GitHub Repository:** https://github.com/VedisVigourous/Cloud-Hackathon
 - **Demo Video (2–3 min):** `[UPLOAD CloudWise_Walkthrough_Video.mp4 TO UNLISTED YOUTUBE / DRIVE]`
 - **Architecture Diagram:** [`docs/CloudWise_Architecture_Diagram.png`](docs/CloudWise_Architecture_Diagram.png) · [`docs/CloudWise_Architecture_Diagram.pdf`](docs/CloudWise_Architecture_Diagram.pdf)
 - **Zero-Cost Deployment Guide:** [`DEPLOY.md`](DEPLOY.md)

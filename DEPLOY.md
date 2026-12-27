@@ -10,7 +10,7 @@ No credit or debit card is required. Use your `@abes.ac.in` email where supporte
 
 ## Step 2 — Deploy to Vercel Hobby (~2 min)
 1. Sign up / sign in at https://vercel.com with GitHub (Hobby free plan, **no card**).
-2. Click **Add New → Project** and import `shlokabesec/Cloud-Hackathon`.
+2. Click **Add New → Project** and import `VedisVigourous/Cloud-Hackathon`.
 3. Framework Preset is automatically detected as **Next.js**.
 4. Open **Environment Variables** and add:
    - `DATABASE_URL` = *(your Neon pooled connection string)*
